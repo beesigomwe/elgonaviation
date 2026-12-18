@@ -6,7 +6,7 @@ import { about, images, industrial, services, values } from '../data/content.js'
 const highlights = [
   { value: '24/7', label: 'AOG support & parts hotline' },
   { value: 'C208 · PT6', label: 'Cessna Caravan & PT6 engine expertise' },
-  { value: '8130-3 / Form 1', label: 'Certified, traceable spare parts' },
+  { value: '8130-3 / Form 1', label: 'FAA 8130-3 / EASA Form 1 certified, traceable spare parts' },
   { value: 'ICAO', label: 'Aligned quality & safety documentation' },
 ]
 

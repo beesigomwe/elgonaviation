@@ -50,7 +50,7 @@ export const about = {
   body: [
     'Our core expertise lies in comprehensive aircraft maintenance, repair, and overhaul (MRO) services, delivered by certified engineers who adhere to the strictest international safety standards. To ensure minimal downtime and keep your fleet airborne, we maintain an extensive, agile supply chain network delivering factory-grade, certified aircraft parts on demand.',
     'Beyond hands-on maintenance, our specialized aviation consultancy team brings decades of regulatory, operational, and financial insight to help operators optimize fleet management, ensure compliance, and streamline capital investments. Paired with our fleet monitoring systems, we provide real-time diagnostic tracking and predictive maintenance analytics to catch potential issues long before they impact your schedule.',
-    "At Elgon Aviation, we don't just service aircraft: we optimize operations, mitigate risk, and elevate your profitability. Partner with us to elevate your fleet's potential and experience precision aviation support engineered for the modern sky.",
+    "At Elgon Aviation, we don't just service aircraft — we optimize operations, mitigate risk, and elevate your profitability. Partner with us to elevate your fleet's potential and experience precision aviation support engineered for the modern sky.",
   ],
   vision:
     'To set the global benchmark for airworthiness and technical excellence, keeping fleets flying safely and seamlessly.',
@@ -61,11 +61,11 @@ export const about = {
 export const values = [
   {
     title: 'Uncompromising Safety',
-    text: 'We place safety at the absolute center of every decision, procedure, and action, ensuring strict adherence to regulatory standards and zero tolerance for defect.',
+    text: 'We place safety at the absolute center of every decision, procedure, and action, ensuring strict adherence to regulatory standards and zero tolerance for defects.',
   },
   {
     title: 'Precision Engineering',
-    text: 'We perform every maintenance task with meticulous attention to detail and expert craft, holding ourselves to the highest standards of technical accuracy and airworthiness.',
+    text: 'We perform every maintenance task with meticulous attention to detail and expert craftsmanship, holding ourselves to the highest standards of technical accuracy and airworthiness.',
   },
   {
     title: 'Relentless Innovation',
