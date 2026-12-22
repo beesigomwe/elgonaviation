@@ -1,0 +1,18 @@
+# Canonical host. Standard Netlify-style host rules; Railway compiles _redirects
+# into the static Website release. Path-only rules below keep SPA routing intact
+# if a host rule is ignored.
+https://www.elgonaviation.com/*  https://elgonaviation.com/:splat  301!
+http://www.elgonaviation.com/*   https://elgonaviation.com/:splat  301!
+
+# Valid client routes rewrite to the SPA shell.
+/about               /index.html  200
+/about/              /index.html  200
+/services            /index.html  200
+/services/           /index.html  200
+/beyond-aviation     /index.html  200
+/beyond-aviation/    /index.html  200
+/contact             /index.html  200
+/contact/            /index.html  200
+
+# Unknown paths serve the real 404 page. Existing files still win.
+/*                   /404.html    404
